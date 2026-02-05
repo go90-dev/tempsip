@@ -1,0 +1,27 @@
+# Erlang
+ebin/*.beam
+*.beam
+*.dump
+*.swp
+*.swo
+.DS_Store
+
+# rebar3
+_build/
+.rebar3/
+*.lock
+
+# Docker
+*.log
+logs/
+data/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+*.temp
+test_*.erl
